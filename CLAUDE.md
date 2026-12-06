@@ -34,15 +34,9 @@ Standing instructions from the owner. Read this first; don't re-confirm them in 
 
 ## Answering style
 
-- **Every answer ends with two things: a 2-3 sentence summary, then a graph.** Both, every
-  time, even for a one-line change.
-- The summary is 2-3 sentences and nothing more: what changed, and what it means.
-- The graph is a small text chart of whatever moved. ASCII bars by default; a mermaid
-  diagram when the shape matters more than the numbers. A table is not a graph - draw bars.
-- Nothing numeric moved? Chart what the work touched: files changed, steps run, items
-  found, tests passing.
-
-```
-recall   before  ███████▌            0.75
-         after   █████████▍          0.93
-```
+- **Max 2-3 sentences. Direct, on point, no fluff.** No preamble, no recap, no restating
+  the question, no listing what you did not do. Cut every sentence that is not the answer.
+- **Show it as a visual, not more text.** When something is worth showing, draw it: a small
+  bar chart, a diagram. Never a wall of prose or a stack of tables.
+- **A visual only when it helps** - a number that moved, a before/after, a comparison.
+  Nothing to show: give the answer and stop.
