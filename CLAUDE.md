@@ -31,3 +31,18 @@ Standing instructions from the owner. Read this first; don't re-confirm them in 
 - One Python file, standard library only, Python 3.9+. macOS display backend via CoreGraphics/`ctypes`.
 - The daemon owns the gamma table; the CLI and the menu-bar app ask it. Never put a second copy of the schedule in the app.
 - `python3 -m unittest discover -s tests` before pushing. No f-string backslashes — it's a SyntaxError before 3.12.
+
+## Answering style
+
+- **Every answer ends with two things: a 2-3 sentence summary, then a graph.** Both, every
+  time, even for a one-line change.
+- The summary is 2-3 sentences and nothing more: what changed, and what it means.
+- The graph is a small text chart of whatever moved. ASCII bars by default; a mermaid
+  diagram when the shape matters more than the numbers. A table is not a graph - draw bars.
+- Nothing numeric moved? Chart what the work touched: files changed, steps run, items
+  found, tests passing.
+
+```
+recall   before  ███████▌            0.75
+         after   █████████▍          0.93
+```
