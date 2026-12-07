@@ -32,6 +32,19 @@ Standing instructions from the owner. Read this first; don't re-confirm them in 
 - The daemon owns the gamma table; the CLI and the menu-bar app ask it. Never put a second copy of the schedule in the app.
 - `python3 -m unittest discover -s tests` before pushing. No f-string backslashes — it's a SyntaxError before 3.12.
 
+## Tool output discipline
+- Pipe noisy commands: `cmd 2>&1 | tail -5`. Never let a stack trace print twice.
+- A command that fails the same way twice: stop and change approach, don't retry a third time.
+- Don't `cat` a data file to inspect it — query one field (`python3 -c`, `jq -r`).
+- One scratch script, re-run with an argument. Never `try2.js` … `try8.js`.
+
+## Testing off a Mac
+- The display backend is macOS CoreGraphics. In a Linux container the gamma path cannot run
+  at all: test the schedule and the maths with `python3 -m unittest discover -s tests 2>&1 | tail -5`,
+  then say plainly which part was not exercised. Don't hunt for a workaround.
+- One file, standard library only — read the function with `sed -n`, don't open the whole file
+  to change ten lines.
+
 ## Answering style
 
 - **Max 2-3 sentences. Direct, on point, no fluff.** No preamble, no recap, no restating
